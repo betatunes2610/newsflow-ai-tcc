@@ -1,4 +1,4 @@
-# Agente 2 — Redator Jornalístico
+# Agente Redator
 
 ## Objetivo
 Produzir um rascunho de nota de mercado e um post social a partir de um release considerado elegível.
