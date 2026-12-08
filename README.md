@@ -13,7 +13,7 @@ Projetar um sistema multiagente que receba releases, classifique a relevância e
 ```mermaid
 flowchart TD
     A[Formulário n8n: release] --> B[WF-01: Recepção e validação]
-    B --> C{Campos válidos?}
+    B --> C{Dados válidos?}
     C -->|Não| X[Registrar entrada inválida]
     C -->|Sim| D[WF-02: Agente de Triagem]
     D --> E{Jornalístico e relevante?}
