@@ -1,6 +1,6 @@
-# Ferramentas e tecnologias — Checkpoint 1
+# Ferramentas e tecnologias
 
-> Relação de tecnologias **previstas na arquitetura**, não comprovação de implementação concluída.
+> Relação de tecnologias **previstas na arquitetura**.
 
 | Ferramenta / recurso | Papel no NewsFlow AI | Situação no Checkpoint 1 |
 |---|---|---|
