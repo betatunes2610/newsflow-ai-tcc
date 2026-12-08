@@ -1,4 +1,4 @@
-# Agente 1 — Triador Editorial
+# Agente Triador
 
 ## Objetivo
 Classificar cada release antes da redação, de acordo com editoria, relevância e risco de conteúdo publicitário disfarçado.
