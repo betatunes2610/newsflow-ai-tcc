@@ -38,12 +38,19 @@ Analisar press releases recebidos e determinar sua classificação editorial, re
 ## FORMATO DE SAÍDA
 
 {
+
   "editoria": "AGENCIAS",
+  
   "relevancia": "ALTA",
+  
   "classificacao": "JORNALISTICO",
+  
   "justificativa": "Justificativa fundamentada no release",
+  
   "seguir_redacao": true,
+  
   "pontos_atencao": []
+  
 }
 
 Retorne somente o objeto JSON, respeitando exatamente os nomes dos campos.
