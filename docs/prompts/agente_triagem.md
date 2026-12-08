@@ -54,9 +54,15 @@ Sua função é analisar o conteúdo recebido e determinar sua classificação e
 ## Saída obrigatória
 
 {
-"titulo_nota": "Titulo jornalistico",
-"nota": "Texto da nota",
-"post_social": "Texto para rede social",
-"informacoes_utilizadas": [],
-"pontos_apurar": []
+
+  "titulo_nota": "Titulo jornalistico",
+  
+  "nota": "Texto da nota",
+  
+  "post_social": "Texto para rede social",
+  
+  "informacoes_utilizadas": [],
+  
+  "pontos_apurar": []
+  
 }
