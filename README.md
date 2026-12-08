@@ -53,9 +53,9 @@ flowchart TD
 
 ## Ferramentas
 
-n8n local, n8n Form Trigger, Execute Sub-workflow, Google Gemini, AI Agent, RAG/Vector Store, embeddings, Structured Output Parser, Google Sheets e GitHub.
+n8n local, n8n Form Trigger, Google Gemini, AI Agent, RAG/Vector Store, Google Sheets e GitHub.
 
-**[Lista detalhada de ferramentas e justificativas](docs/checkpoint-01/ferramentas/ferramentas_utilizadas.md)**
+
 
 ## Dados e critérios de avaliação planejados
 
@@ -66,7 +66,4 @@ n8n local, n8n Form Trigger, Execute Sub-workflow, Google Gemini, AI Agent, RAG/
 - Meta de sinalizar todos os casos publicitários presentes na amostra de teste.
 - Revisão e decisão editorial humanas obrigatórias.
 
-## Escopo do Checkpoint 1
-
-Este checkpoint apresenta **a arquitetura proposta**, **as ferramentas previstas** e **as Skills planejadas**. Não constitui evidência de workflows implementados ou metas atingidas.
 
