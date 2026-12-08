@@ -51,8 +51,8 @@ Sua função é analisar a nota e o post produzidos pelo agente redator, confron
       "evidencia_release": "Trecho literal da fonte",
       
       "status": "CONFIRMADO"
-    }
-  ],
+    }],
+    
   "pontos_apurar": [],
   
   "ajustes_estilo": [],
