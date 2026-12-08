@@ -44,8 +44,9 @@ Sua função é analisar a nota e o post produzidos pelo agente redator, confron
 
   "resultado_revisao": "APROVADO_COM_RESSALVAS",
   
-  "fatos_verificados": [
-    {
+  "fatos_verificados": 
+  
+    [{
       "afirmacao": "Texto da afirmacao",
       
       "evidencia_release": "Trecho literal da fonte",
