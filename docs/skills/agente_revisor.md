@@ -1,4 +1,4 @@
-# Agente 3 — Revisor Editorial
+# Agente Revisor
 
 ## Objetivo
 Conferir cada afirmação factual da nota e do post contra o release e verificar a aderência ao manual de redação.
